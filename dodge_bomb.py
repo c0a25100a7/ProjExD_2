@@ -103,7 +103,6 @@ def main():
             if key_lst[key]:
                 sum_mv[0] += mv[0]      #横方向の移動量
                 sum_mv[1] += mv[1]      #縦方向の移動量
-                
         kk_rct.move_ip(sum_mv)
         if check_bound(kk_rct) != (True, True):
             kk_rct.move_ip(-sum_mv[0], -sum_mv[1])  #動きを無かったことにする
