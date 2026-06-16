@@ -110,8 +110,9 @@ def main():
 
         if tmr == 0:
             bb_rct.move_ip(vx, vy)
-        else tmr > 0:
+        else:
             avx = vx*bb_accs[min(tmr//500, 9)]
+            avy = vy*bb_accs[min(tmr//500, 9)]
             bb_img = bb_imgs[min(tmr//500, 9)]
             bb_rct.move_ip(avx, avy)
             bb_img = bb_imgs[min(tmr // 500, 9)]
