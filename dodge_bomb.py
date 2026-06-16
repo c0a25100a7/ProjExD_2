@@ -103,6 +103,7 @@ def main():
             if key_lst[key]:
                 sum_mv[0] += mv[0]      #横方向の移動量
                 sum_mv[1] += mv[1]      #縦方向の移動量
+                
         kk_rct.move_ip(sum_mv)
         if check_bound(kk_rct) != (True, True):
             kk_rct.move_ip(-sum_mv[0], -sum_mv[1])  #動きを無かったことにする
@@ -114,7 +115,7 @@ def main():
             avx = vx*bb_accs[min(tmr//500, 9)]
             avy = vy*bb_accs[min(tmr//500, 9)]
             bb_img = bb_imgs[min(tmr//500, 9)]
-            
+
             bb_rct.move_ip(avx, avy)
             bb_img = bb_imgs[min(tmr // 500, 9)]
             bb_rct.width = bb_img.get_rect().width
